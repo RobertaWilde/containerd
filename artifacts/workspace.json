@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid68134",
+  "B": "/home/dev/feedback/uid68134",
+  "sha": "cc5457d4ffa87608953983d2ef80dd2dfd98cff3",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "containerd",
+    "repo": "containerd",
+    "sha": "cc5457d4ffa87608953983d2ef80dd2dfd98cff3"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "containerd",
+    "cloneUrl": "https://github.com/RobertaWilde/containerd.git"
+  },
+  "at": "2026-12-04T23:09:59.728Z"
+}
